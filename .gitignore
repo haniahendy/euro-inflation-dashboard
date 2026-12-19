@@ -1,0 +1,4 @@
+data/hicp.csv
+data/inflation.csv
+__pycache__/
+*.pyc
